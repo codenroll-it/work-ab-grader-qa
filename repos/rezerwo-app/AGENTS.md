@@ -26,7 +26,7 @@ The three projects are inline copies in this checkout. They are not clones to sy
 - `../rezerwo-e2e` - end-to-end tests.
 - `../rezerwo-reports` - report definitions.
 
-Do not fetch, pull, or push the original Rezerwo project repositories. For the workshop fork, follow [the root instructions](../../AGENTS.md). After the workshop activation announcement, use `/start-task N` and `/submit-task N` only at the fork root and only on explicit participant invocation. Publish only to the participant fork after separate approval of the previewed changes and commits; do not push to the workshop upstream. Do not refresh a local wiki snapshot. If OpenWiki is needed, wait until the participant connects MCP.
+Do not fetch, pull, or push the original Rezerwo project repositories. For the workshop fork, follow [the root instructions](../../AGENTS.md) and `/PR`; do not push to the workshop upstream. Do not refresh a local wiki snapshot. If OpenWiki is needed, wait until the participant connects MCP.
 
 User-visible changes usually require checking the tests in `../rezerwo-e2e`.
 

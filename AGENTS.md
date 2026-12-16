@@ -6,9 +6,7 @@ Przed pracą przeczytaj [README warsztatu](README.md) i instrukcje w odpowiednim
 
 Bieżące zadanie: `repos/rezerwo-app/tickets/REZ-101.md`. Plany: `repos/rezerwo-app/.plans/REZ-101.md` i `repos/rezerwo-app/.plans/REZ-101-changes.md`. Nie przeglądaj `backup/`, chyba że uczestnik wyraźnie o to poprosi.
 
-Uruchamiaj Claude Code lub GitHub Copilot CLI w katalogu głównym forka. Po ogłoszeniu publicznej aktywacji obsługuj `/start-task N` i `/submit-task N` wyłącznie po wpisaniu polecenia przez uczestnika. Samo polecenie nie daje zgody na zapis ani publikację. Nie konfiguruj oceniania ani testów Rooms na poszczególnych forkach.
-
-Publikuj tylko na własny fork, po wyraźnej zgodzie uczestnika na pokazany zakres zmian i commitów. Używaj jednego PR-a do `jploskonka/work-ab:main`; nie scalaj go. Nie diagnozuj ani nie naprawiaj przygotowanych usterek frontendu przed zadaniem 5. W zadaniu 5 zmieniaj tylko kod aplikacji i dozwolone pliki agenta; zachowaj testy i konfigurację CI. Po każdej zmianie zakresu pokaż nowy podgląd i poczekaj na zgodę przed publikacją. Sprawdzaj Unit i E2E dla bieżącego SHA PR-a na karcie **Checks**. Pokaż końcowy diff i status CI do przeglądu.
+Publikuj tylko na własny fork, po zgodzie uczestnika. Jeden PR do `jploskonka/work-ab:main`; nie scalaj go. Sprawdzaj Rooms CI dla bieżącej wersji PR-a na karcie **Checks** w repozytorium warsztatu. Nie diagnozuj ani nie naprawiaj przygotowanych usterek frontendu przed W5. W W5 uzyskaj raz, przed rozpoczęciem, wyraźną zgodę na cykl napraw, commitów i pushy na gałąź PR. Zmieniaj wyłącznie kod aplikacji. Jeśli narzędzie wymaga zgody, poczekaj na nią; poza tym nie wymagaj przeglądu każdej iteracji. Pokaż końcowy diff i status CI do przeglądu.
 
 Uruchom środowisko z katalogu głównego: `docker compose up -d --build --wait`. OpenWiki działa pod `http://127.0.0.1:8787/mcp`; nie rejestruj go w Claude Code automatycznie.
 
